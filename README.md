@@ -1,6 +1,9 @@
 # Medieval Duel – V0.1
 
 A first playable Godot 4.8 prototype focused on first-person directional sword combat.
+
+Created by Free0Kira.
+
 The arena, longsword, arms and training dummy are built from procedural low-poly geometry; no external assets are required.
 
 ## Run
